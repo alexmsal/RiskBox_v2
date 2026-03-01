@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "RiskBox",
+    "description": "Risk Management & Compliance Platform"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "risks": "Risk Register",
+    "kri": "Risk Indicators",
+    "reports": "Reports",
+    "settings": "Settings"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "loading": "Loading...",
+    "noData": "No data",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "risks": {
+    "title": "Risk Register",
+    "newRisk": "New Risk",
+    "name": "Name",
+    "category": "Category",
+    "owner": "Owner",
+    "status": "Status",
+    "likelihood": "Likelihood",
+    "impact": "Impact",
+    "score": "Score",
+    "inherent": "Inherent Risk",
+    "residual": "Residual Risk"
+  },
+  "statuses": {
+    "identified": "Identified",
+    "assessed": "Assessed",
+    "mitigated": "Mitigated",
+    "accepted": "Accepted",
+    "closed": "Closed"
+  }
+}

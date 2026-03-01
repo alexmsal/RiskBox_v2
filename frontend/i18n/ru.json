@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "RiskBox",
+    "description": "Платформа управления рисками и комплаенса"
+  },
+  "nav": {
+    "dashboard": "Дашборд",
+    "risks": "Реестр рисков",
+    "kri": "Индикаторы риска",
+    "reports": "Отчёты",
+    "settings": "Настройки"
+  },
+  "auth": {
+    "login": "Вход",
+    "register": "Регистрация",
+    "logout": "Выход",
+    "email": "Email",
+    "password": "Пароль",
+    "forgotPassword": "Забыли пароль?"
+  },
+  "common": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "create": "Создать",
+    "search": "Поиск",
+    "filter": "Фильтр",
+    "export": "Экспорт",
+    "loading": "Загрузка...",
+    "noData": "Нет данных",
+    "profile": "Профиль",
+    "settings": "Настройки"
+  },
+  "risks": {
+    "title": "Реестр рисков",
+    "newRisk": "Новый риск",
+    "name": "Название",
+    "category": "Категория",
+    "owner": "Владелец",
+    "status": "Статус",
+    "likelihood": "Вероятность",
+    "impact": "Воздействие",
+    "score": "Оценка",
+    "inherent": "Присущий риск",
+    "residual": "Остаточный риск"
+  },
+  "statuses": {
+    "identified": "Идентифицирован",
+    "assessed": "Оценён",
+    "mitigated": "Смягчён",
+    "accepted": "Принят",
+    "closed": "Закрыт"
+  }
+}

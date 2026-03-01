@@ -1,0 +1,38 @@
+[tool.poetry]
+name = "riskbox-backend"
+version = "0.1.0"
+description = "RiskBox — платформа управления рисками и комплаенса"
+authors = ["RiskBox Team"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115"
+uvicorn = { extras = ["standard"], version = "^0.34" }
+sqlalchemy = { extras = ["asyncio"], version = "^2.0" }
+asyncpg = "^0.30"
+pydantic = "^2.6"
+pydantic-settings = "^2.2"
+alembic = "^1.13"
+python-jose = { extras = ["cryptography"], version = "^3.3" }
+httpx = "^0.28"
+python-multipart = "^0.0.20"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-asyncio = "^0.23"
+ruff = "^0.3"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
